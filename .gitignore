@@ -1,0 +1,23 @@
+# PlatformIO
+.pio/
+.vscode/
+
+# Vivado (regenerable build output)
+*.cache/
+*.gen/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdf
+ssm.db
+
+# Secrets — never commit real credentials
+include/config.h
+include/secrets.h
+hostinger/private/
+*.env
